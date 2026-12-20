@@ -1,0 +1,9 @@
+{
+  "name": "my-kvm-node",
+  "kind": "kvm",
+  "token": "PASTE_TOKEN_FROM_PANEL",
+  "panel": "https://YOUR-PANEL-URL",
+  "port": 9100,
+  "data_dir": "data",
+  "tunnel": true
+}
